@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "phrase": "年明けにしませんか？",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「年明けにしませんか」",
+    "sub": "年末の会議で使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「年明けにしませんか？」",
+    "body": "年末の会議で話が長引いて、\n「この件、年明けにしませんか？」\nって言いたくなること、ありますよね。\n\nでも英語だと角が立たないか心配…",
+    "chara": "trouble",
+    "chara_says": "年明けにって…\nnext year? 合ってる？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Can it wait till January?",
+      "note": "「1月まで待てますか？」と\n年明けに回せるかをやわらかく聞く言い方。",
+      "tip": {
+        "en": "Could this wait until January?",
+        "ja": "Could にするとよりていねいに"
+      },
+      "casual": 2
+    },
+    {
+      "en": "Let's pick it up next year.",
+      "note": "「来年また続きをやりましょう」。\n議題をいったん区切る時に使えます。",
+      "casual": 2
+    },
+    {
+      "en": "Can we push it back?",
+      "note": "「後ろにずらせますか？」と率直な言い方。\n※push back は「反論する」の意味もあり。",
+      "casual": 3,
+      "example": {
+        "en": "Can we push it back to January?",
+        "ja": "1月にずらせますか？"
+      }
+    },
+    {
+      "lead": "シンプルに言うなら！",
+      "en": "Let's talk in January.",
+      "note": "「1月に話しましょう」。\n短くてわかりやすく、チーム内で使いやすいです。",
+      "casual": 3
+    }
+  ],
+  "caption": "「年明けにしませんか？」英語で言えますか？\n\n年内最後の会議、決めきれない議題はスマートに年明けへ。\n\n目上の人には Could this wait until January?、チームなら Let's pick it up next year. がおすすめ！\n\n年末までに片付けたい仕事、まだ残っていますか？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語フレーズ"
+  ],
+  "summary_chara": "idea",
+  "summary_says": "年末の会議で\nこれ使ってみよう！"
+}
