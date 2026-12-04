@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "phrase": "今年あっという間だったね",
+  "genre": "日常",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「今年あっという\n間だったね」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「今年あっという間だったね」",
+    "body": "12月になると、つい\n「今年あっという間だったね」\nって言いたくなりますよね。\n\nでも英語だと Fast… で止まっちゃう…",
+    "chara": "trouble",
+    "chara_says": "あっという間って…\nVery fast year?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "This year flew by.",
+      "note": "「今年はあっという間だった」。\nfly by は「飛ぶように過ぎる」の意味。",
+      "casual": 3,
+      "tip": {
+        "en": "This year went by so fast.",
+        "ja": "もっと会話っぽく言うなら"
+      }
+    },
+    {
+      "en": "Time flies.",
+      "note": "「時が経つのは早いね」という決まり文句。\n年末以外にも使えます。",
+      "casual": 3
+    },
+    {
+      "en": "Where did the year go?",
+      "note": "「1年どこ行っちゃったの？」と\n驚きを込めたちょっとユーモアのある言い方。",
+      "casual": 4
+    },
+    {
+      "lead": "12月ならでは！",
+      "en": "It's already December!",
+      "note": "「もう12月だよ！」と驚く感じ。\n年末のスモールトークの入り口にぴったり。",
+      "casual": 3
+    }
+  ],
+  "caption": "「今年あっという間だったね」英語で言えますか？\n\n年末の会話の定番ひと言。英語でもスモールトークのきっかけになります。\n\nまずは This year flew by. を、ちょっとユーモアを込めるなら Where did the year go? がおすすめ！\n\nあなたの今年は長かった？あっという間だった？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "年末の会話で\nThis year flew by. 言う！"
+}

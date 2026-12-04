@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "phrase": "持ち帰って検討します",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「持ち帰って検討します」",
+    "sub": "すぐ出てきますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「持ち帰って検討します」",
+    "body": "英語の会議で急に意見を求められて、\n「一度持ち帰って検討します」\nと言いたい時、ありますよね。\n\nでもその場で Yes. と言っちゃう…",
+    "chara": "surprised",
+    "chara_says": "持ち帰るって…\nTake out? ちがうよね…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Let me get back to you.",
+      "note": "「改めてお返事します」。\n会議で一番使いやすい定番フレーズです。",
+      "casual": 2
+    },
+    {
+      "en": "I'll check with my team.",
+      "note": "「チームに確認します」。\n自分だけで決められない時に便利です。",
+      "casual": 2,
+      "tip": {
+        "en": "Let me take this back to my team.",
+        "ja": "「持ち帰ります」にいちばん近い言い方"
+      }
+    },
+    {
+      "en": "I'll look into it.",
+      "note": "「調べておきます」。\n宿題として引き受ける感じが伝わります。",
+      "casual": 2
+    },
+    {
+      "lead": "考える時間がほしい時は！",
+      "en": "Can I think it over?",
+      "note": "「少し考えてもいいですか？」。\nやわらかく時間をもらう言い方です。",
+      "casual": 3,
+      "tip": {
+        "en": "Could I have some time to think?",
+        "ja": "会議ではこちらのほうがていねい"
+      }
+    }
+  ],
+  "caption": "「持ち帰って検討します」英語で言えますか？\n\n英語の会議で即答できない時、その場で Yes. と言わなくても大丈夫。\n\nまずは Let me get back to you. を覚えておくと、落ち着いて対応できます！\n\n会議でとっさに返事に困ったこと、ありますか？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語フレーズ"
+  ],
+  "summary_chara": "smug",
+  "summary_says": "次の会議では\n落ち着いて持ち帰る！"
+}

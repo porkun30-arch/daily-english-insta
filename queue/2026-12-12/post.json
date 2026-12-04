@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12",
+  "phrase": "部屋の暖房がつかないんですが",
+  "genre": "旅行",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「部屋の暖房が\nつかないんですが」",
+    "sub": "旅行前に保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「部屋の暖房がつかない」",
+    "body": "冬の海外旅行、ホテルの部屋が\n寒いのに暖房がつかない…！\n\nフロントに電話したいけど、\n英語でなんて言えばいいか迷いますよね。",
+    "chara": "trouble",
+    "chara_says": "寒いのに…\nHeater no! で通じる？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "The heater isn't working.",
+      "note": "「暖房が動いていません」。\nまずはこれで状況が伝わります。",
+      "casual": 2,
+      "tip": {
+        "en": "The heater won't turn on.",
+        "ja": "「スイッチを入れてもつかない」なら"
+      }
+    },
+    {
+      "en": "My room is really cold.",
+      "note": "「部屋がすごく寒いです」。\n暖房以外が原因かもしれない時にも使えます。",
+      "casual": 3
+    },
+    {
+      "en": "Can someone take a look?",
+      "note": "「誰か見に来てもらえますか？」。\n修理をお願いする時のひと言です。",
+      "casual": 2,
+      "tip": {
+        "en": "Could you send someone up?",
+        "ja": "フロントへの電話ならこの言い方も"
+      }
+    },
+    {
+      "lead": "ついでに頼むなら！",
+      "en": "Could I get a blanket?",
+      "note": "「毛布をもらえますか？」。\n直るまでの間に頼んでおくと安心です。",
+      "tip": {
+        "en": "Could I get an extra blanket?",
+        "ja": "「もう1枚」なら extra を足して"
+      },
+      "casual": 2
+    }
+  ],
+  "caption": "「部屋の暖房がつかないんですが」英語で言えますか？\n\n冬の旅行先で困りがちなのが、ホテルの部屋が寒いトラブル。我慢せずにフロントに伝えましょう。\n\nThe heater isn't working. と Can someone take a look? のセットで覚えておけば安心です！\n\nホテルで困ったこと、ありますか？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行"
+  ],
+  "reel": {
+    "hook": "ホテルの暖房がつかない時、なんて言う？",
+    "phrase_indexes": [
+      0,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「暖房がつかない」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "idea",
+  "summary_says": "寒かったら我慢せず\nフロントに言ってみる！"
+}
