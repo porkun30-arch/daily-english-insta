@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "phrase": "楽しかった！",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「楽しかった」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「楽しかった！」",
+    "body": "パーティーや飲み会の帰りぎわ、\n「楽しかった！ありがとう」\nってちゃんと伝えたいですよね。\n\nでも It was fun. で終わりがち…",
+    "chara": "trouble",
+    "chara_says": "楽しかったのに…\nIt was fun. しか出ない…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I had a great time!",
+      "note": "「とても楽しかったです！」の定番。\n友達にも目上の人にも使えます。",
+      "casual": 3
+    },
+    {
+      "en": "That was so much fun!",
+      "note": "「めちゃめちゃ楽しかった！」。\nso much で気持ちがぐっと伝わります。",
+      "casual": 4
+    },
+    {
+      "lead": "友達どうしなら！",
+      "en": "I had a blast!",
+      "note": "「最高に楽しかった！」というくだけた言い方。\n同僚や友達に使えます。",
+      "casual": 4
+    },
+    {
+      "lead": "招いてくれた人に！",
+      "en": "Thanks for having me!",
+      "note": "「呼んでくれてありがとう！」。\nホームパーティーの帰りに添えると◎。",
+      "example": {
+        "en": "Thanks for having me! The food was amazing.",
+        "ja": "呼んでくれてありがとう！ごはん最高だった。"
+      },
+      "casual": 3
+    }
+  ],
+  "caption": "「楽しかった！」英語で言えますか？\n\nIt was fun. だけでも伝わるけど、もうひと言あると気持ちがぐっと伝わります。\n\nまずは I had a great time!、招いてくれた人には Thanks for having me! もセットで！\n\n今年いちばん楽しかった集まりは？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ"
+  ],
+  "reel": {
+    "hook": "「楽しかった！」を英語で言うと？",
+    "phrase_indexes": [
+      0,
+      1,
+      3
+    ]
+  },
+  "reel_caption": "「楽しかった！」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "happy",
+  "summary_says": "次の飲み会のあと\nI had a blast! って言う！"
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-08",
+  "phrase": "お会計お願いします",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「お会計お願いします」",
+    "sub": "旅行前に保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「お会計お願いします」",
+    "body": "海外のレストランで食べ終わったあと、\n「お会計お願いします」が\nすっと出てこないと焦りますよね。\n\nチップや割り勘も気になるところ。",
+    "chara": "trouble",
+    "chara_says": "お会計って…\nPlease money? ちがうよね…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Could we get the check?",
+      "note": "「お会計お願いします」の定番。\nイギリスでは check ではなく bill です。",
+      "tip": {
+        "en": "Check, please.",
+        "ja": "店員さんと目が合った時の短い言い方"
+      },
+      "casual": 2
+    },
+    {
+      "en": "Can I pay by card?",
+      "note": "「カードで払えますか？」。\n小さなお店では先に聞いておくと安心です。",
+      "casual": 3
+    },
+    {
+      "en": "Can we split the bill?",
+      "note": "「割り勘にできますか？」という意味。\nbill はアメリカでもこの形でよく使います。",
+      "casual": 3,
+      "tip": {
+        "en": "Could we get separate checks?",
+        "ja": "自分の分だけ別会計にしたい時は"
+      }
+    },
+    {
+      "lead": "チップが気になったら！",
+      "en": "Is the tip included?",
+      "note": "「チップは含まれていますか？」。\nサービス料込みのお店もあるので確認を。",
+      "casual": 3,
+      "tip": {
+        "en": "Is service included?",
+        "ja": "ヨーロッパではこちらもよく聞きます"
+      }
+    }
+  ],
+  "caption": "「お会計お願いします」英語で言えますか？\n\n年末年始の海外旅行、レストランで食べ終わったあとに意外と困るのがお会計。\n\nまずは Could we get the check? を覚えておけば安心です。チップが気になったら Is the tip included? も！\n\n海外のお会計で困ったことはありますか？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行"
+  ],
+  "reel": {
+    "hook": "海外のレストランで、お会計ってなんて言う？",
+    "phrase_indexes": [
+      0,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「お会計お願いします」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "smug",
+  "summary_says": "旅行先で\nCheck, please. って言ってみる！"
+}
