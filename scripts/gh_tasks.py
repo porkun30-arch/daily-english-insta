@@ -137,10 +137,10 @@ def close_used():
 def pr_body(branch: str, dates: list[str]):
     owner_repo = REPO or "OWNER/REPO"
     raw = f"https://raw.githubusercontent.com/{owner_repo}/{branch}"
-    lines = ["## 来週の投稿（スマホで確認 → OKならマージ）", "",
+    lines = ["## 来週の投稿（自動でマージされます）", "",
              "- 表紙をタップすると原寸で見られます。全スライドは「Files changed」から",
-             "- **体験談なし** の日は `post.json` の `experience.text` に追記してください（画像は自動で再生成されます）",
-             "- 直したい点はコメントで指示 → 手元/次回の Claude Code で修正、または該当日のフォルダを削除してマージ", ""]
+             "- この PR は画像・リールの生成後に自動でマージされ、各日の定刻に投稿されます",
+             "- 止めたい日があれば、投稿日より前に main の queue/<日付>/ を削除してください", ""]
     for d in sorted(dates):
         f = ROOT / "queue" / d / "post.json"
         if not f.exists():

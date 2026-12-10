@@ -1,7 +1,7 @@
 # daily_english_tsubasa 自動運用リポジトリ
 
 Instagram @daily_english_tsubasa の投稿を AI 社員チームで生成・管理するリポジトリ。
-**main にマージされた投稿 = 承認済み**。投稿は GitHub Actions が自動で行う。
+**main にマージされた投稿 = 承認済み**。week ブランチの PR は画像・リール生成後に Actions が**自動でマージ**する（つばさの事前承認なし・2026-12-10〜）。投稿は GitHub Actions が自動で行う。
 
 ## チーム体制
 | 部署 | 役割 | 定義 | 起動 |

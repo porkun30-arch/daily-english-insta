@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: pr-${{ github.ref }}
@@ -67,3 +68,12 @@ jobs:
           else
             gh pr create --head "$BR" --base main --title "来週の投稿：${BR#week/} 〜" --body-file body.md
           fi
+
+      # 承認なしで自動投稿する設定（2026-12-10〜）：画像・リールができたら PR を自動でマージする
+      # GITHUB_TOKEN でのマージは on-main を起動しないので、体験談 Issue の後処理は手動起動で呼ぶ
+      - name: Auto-merge
+        if: steps.d.outputs.dates != ''
+        run: |
+          BR="${GITHUB_REF_NAME}"
+          gh pr merge "$BR" --merge
+          gh workflow run on-main.yml --ref main

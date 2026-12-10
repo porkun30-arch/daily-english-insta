@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths: ["queue/**/post.json", "research/20*.md"]
+  workflow_dispatch:   # pr.yml の自動マージ後に呼ばれる
 
 permissions:
   contents: write
