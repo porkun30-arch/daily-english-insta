@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-17",
+  "phrase": "休み中は返信が遅れます",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「休み中は返信が\n遅れます」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「休み中は返信が遅れます」",
+    "body": "年末年始の休みの前に、\n「休み中は返信が遅れます」\nって伝えておきたいですよね。\n\nでも会議やメールで\n英語でどう言えばいいか迷っちゃう…",
+    "chara": "trouble",
+    "chara_says": "Holiday…slow reply…\nこれで伝わる？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I'll be out of the office.",
+      "note": "「不在にします」。\n会議でもメールでも使える定番表現です。",
+      "tip": {
+        "en": "I'll be off starting Dec 26.",
+        "ja": "「26日から休みます」と日付も一緒に"
+      },
+      "casual": 2
+    },
+    {
+      "en": "Replies may be delayed.",
+      "note": "「返信が遅れるかもしれません」。\n不在メール（自動返信）の定番の書き方です。",
+      "casual": 1
+    },
+    {
+      "en": "I'll reply when I'm back.",
+      "note": "「戻ったら返信します」。\n不在の連絡にこの一言を添えると相手も安心。",
+      "casual": 3
+    },
+    {
+      "lead": "急ぎの時は！",
+      "en": "Please contact Ken.",
+      "note": "「ケンに連絡してください」。\n担当の人の名前を入れて使います。",
+      "casual": 2,
+      "example": {
+        "en": "For anything urgent, please contact Ken.",
+        "ja": "急ぎの件はケンに連絡してください。"
+      }
+    }
+  ],
+  "caption": "「休み中は返信が遅れます」英語で言えますか？\n\n年末年始の休み前に、会議や不在メールで伝えておきたい一言。日付と「戻ったら返信します」をセットにすると親切です。\n\n会議では I'll be out of the office.、メールでは Replies may be delayed. がおすすめ！\n\n休み前に使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語メール"
+  ],
+  "reel": {
+    "hook": "「休み中は返信が遅れます」英語で言うと？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「休み中は返信が遅れます」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "idea",
+  "summary_says": "休み前の会議で\nI'll be out of the office."
+}

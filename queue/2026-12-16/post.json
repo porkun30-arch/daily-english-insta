@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "phrase": "観光です（入国審査で）",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「観光です」",
+    "sub": "年末年始の\n旅行前に保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「観光です」",
+    "body": "入国審査って、\n何も悪いことしてないのに\nなぜか緊張しますよね。\n\n「観光です」の一言が\nとっさに出てこない…",
+    "chara": "trouble",
+    "chara_says": "目的は…えっと…\nKankou desu!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "目的を聞かれたら！",
+      "en": "I'm here for sightseeing.",
+      "note": "What's the purpose of your visit?\nと聞かれた時の定番の答えです。",
+      "tip": {
+        "en": "Sightseeing.",
+        "ja": "一言だけでもちゃんと通じます"
+      },
+      "casual": 2
+    },
+    {
+      "en": "I'm here on vacation.",
+      "note": "「休暇で来ました」。\nsightseeing と同じように使えます。\n（イギリス英語では on holiday）",
+      "casual": 3
+    },
+    {
+      "lead": "期間を聞かれたら！",
+      "en": "I'm staying for five days.",
+      "note": "How long are you staying?\nへの答え。数字を入れ替えて使えます。",
+      "tip": {
+        "en": "Five days.",
+        "ja": "短く答えてもOK"
+      },
+      "casual": 2
+    },
+    {
+      "lead": "滞在先を聞かれたら！",
+      "en": "I'm staying at a hotel.",
+      "note": "Where are you staying? への答え。\nホテル名や予約画面を見せるとスムーズ。",
+      "casual": 2
+    }
+  ],
+  "caption": "「観光です」英語で言えますか？\n\n年末年始に海外へ行く人は、入国審査の前にチェック！聞かれることはだいたい決まっているので、答えを準備しておけば安心です。\n\n目的は I'm here for sightseeing.、期間は I'm staying for five days. のように答えればOK！\n\nいちばん役に立ちそうなのは 1〜4 のどれ？番号でコメントしてください💬 旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#入国審査"
+  ],
+  "summary_chara": "smug",
+  "summary_says": "これで入国審査も\nこわくない！"
+}

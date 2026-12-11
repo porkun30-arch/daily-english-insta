@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-14",
+  "phrase": "今年もお世話になりました",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「今年もお世話に\nなりました」",
+    "sub": "年末の会議で使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「今年もお世話になりました」",
+    "body": "年内最後の会議やメールで\n「今年もお世話になりました」\nって言いたくなりますよね。\n\nでも英語にぴったりの言葉がなくて\n困っちゃう…",
+    "chara": "trouble",
+    "chara_says": "お世話になり…\nThank you for care?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Thanks for everything!",
+      "note": "「今年もいろいろありがとう」。\n1年分の感謝をまとめて伝える定番です。",
+      "casual": 3,
+      "tip": {
+        "en": "Thanks for everything this year!",
+        "ja": "this year をつけると「今年も」がはっきり"
+      }
+    },
+    {
+      "en": "I appreciate your help.",
+      "note": "「助けていただき感謝しています」。\n上司や取引先にも使える丁寧な言い方。",
+      "casual": 2
+    },
+    {
+      "en": "Thanks for a great year!",
+      "note": "「いい1年をありがとう！」。\n同僚や友達に明るく言うならこれ。",
+      "casual": 4
+    },
+    {
+      "lead": "来年につなげるなら！",
+      "en": "See you in the new year!",
+      "note": "「また来年もよろしく」の気持ちで。\n年明けにまた会う人への一言です。",
+      "casual": 3
+    }
+  ],
+  "caption": "「今年もお世話になりました」英語で言えますか？\n\n年内最後の会議やメールで言いたいこの一言。英語にはぴったりの決まり文句がないので、「ありがとう」を具体的に伝えるのがコツです。\n\n上司や取引先には I appreciate your help.、チームの仲間には Thanks for everything! がおすすめ！\n\n年内最後の会議で使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語フレーズ"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "年内最後の会議で\nThanks for everything!"
+}

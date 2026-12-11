@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "phrase": "それな！",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「それな！」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「それな！」",
+    "body": "友達との会話で\n「それな！」「わかる〜」\nって毎日のように言いますよね。\n\nでも英語だと I see. ばかりに\nなっちゃう…",
+    "chara": "trouble",
+    "chara_says": "それな！って…\nI see. しか出ない…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I know, right?",
+      "note": "「だよね！」「それな！」の定番。\n強い共感をそのまま伝えられます。",
+      "casual": 4
+    },
+    {
+      "en": [
+        "Right?!",
+        "Totally!"
+      ],
+      "note": "短く「それな！」。\nRight?! は語尾を上げて言うのがコツ。",
+      "casual": 4
+    },
+    {
+      "en": "Tell me about it.",
+      "note": "直訳は「それについて話して」ですが、\nグチに「ほんとそれ」と返す時に使います。",
+      "casual": 4
+    },
+    {
+      "lead": "ちょっと丁寧に言うなら！",
+      "en": "I feel the same way.",
+      "note": "「私も同じ気持ちです」。\n会議や目上の人にも使える共感の一言。",
+      "casual": 2
+    }
+  ],
+  "caption": "「それな！」英語で言えますか？\n\n毎日のように使う相づち。英語だと I see. ばかりになりがちですが、共感の気持ちが伝わる言い方があります。\n\n友達には I know, right?、グチへの返事なら Tell me about it. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#相づち"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "次は I see. じゃなくて\nI know, right?"
+}

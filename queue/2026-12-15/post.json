@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "phrase": "気を使わなくていいのに",
+  "genre": "日常",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「気を使わなくて\nいいのに」",
+    "sub": "すぐ出てきますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「気を使わなくていいのに」",
+    "body": "プレゼントをもらった時、\nつい「気を使わなくていいのに〜」\nって言っちゃいますよね。\n\nでも英語で言おうとすると\nNo, no… になっちゃう。",
+    "chara": "surprised",
+    "chara_says": "気を使わなくて…\nDon't use your mind?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "You shouldn't have!",
+      "note": "「そんな、いいのに！」の定番。\n嬉しい気持ちを込めて言うフレーズです。",
+      "casual": 3
+    },
+    {
+      "en": "Aw, you didn't have to!",
+      "note": "「わざわざよかったのに〜」。\nAw, をつけると嬉しさが伝わります。",
+      "casual": 4
+    },
+    {
+      "en": "How thoughtful of you!",
+      "note": "「お気遣いが嬉しいです」。\n目上の人からのプレゼントにも◎",
+      "casual": 2
+    },
+    {
+      "lead": "最後はこれで締め！",
+      "en": "I love it. Thank you!",
+      "note": "「すごく気に入りました、ありがとう！」。\n遠慮より嬉しさを伝えるのが英語流です。",
+      "casual": 3
+    }
+  ],
+  "caption": "「気を使わなくていいのに」すぐ出てきますか？\n\nクリスマスプレゼントをもらった時のこの一言。英語では遠慮するより「嬉しい！」を伝えるのが自然です。\n\n定番は You shouldn't have!、目上の人には How thoughtful of you! がおすすめ！\n\nプレゼントをもらったら使いたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#クリスマス"
+  ],
+  "reel": {
+    "hook": "「気を使わなくていいのに」英語で言うと？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「気を使わなくていいのに」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "idea",
+  "summary_says": "プレゼントもらったら\nYou shouldn't have!"
+}
