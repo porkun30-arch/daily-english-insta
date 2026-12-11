@@ -232,15 +232,24 @@ def slide_cover(p, bg):
     tape(img, p["cover"].get("tape") or STYLE["tape_text"])
     title, sub = p["cover"]["title"], p["cover"].get("sub", "")
     tw = W - 140
+
+    def fits(text, size, lines):
+        # 句読点のぶら下げ（禁則）で幅を超えた行も「収まっていない」とみなす
+        fnt = font("title", size)
+        ls = layout(text, fnt, tw)
+        return len(ls) <= lines and all(sum(fnt.getlength(t) for t, _ in l) <= tw for l in ls)
+
     # タイトルはできるだけ1行で（長ければ2行に）
     ts = None
     for s in range(200, 119, -4):
-        if len(layout(title, font("title", s), tw)) == 1:
+        if fits(title, s, 1):
             ts = s
             break
     if ts is None:
-        ts = fit_size(title, "title", 160, 96, tw, 2)
-    ss = fit_size(sub, "title", 100, 56, tw, 2) if sub else 0
+        ts = next((s for s in range(160, 95, -4) if fits(title, s, 2)), None) \
+            or fit_size(title, "title", 160, 96, tw, 2)
+    ss = next((s for s in range(100, 55, -4) if fits(sub, s, 2)), None) \
+        or fit_size(sub, "title", 100, 56, tw, 2) if sub else 0
     th = text_h(title, "title", ts, tw, 1.18)
     sh = text_h(sub, "title", ss, tw, 1.25) if sub else 0
     gap = 60 if sub else 0
