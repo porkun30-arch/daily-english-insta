@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "phrase": "よいお年を！",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「よいお年を」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「よいお年を！」",
+    "body": "年内最後に会う人に\n「よいお年を！」\nって言いたくなりますよね。\n\nでも英語だと Bye! だけで\n終わっちゃう…",
+    "chara": "trouble",
+    "chara_says": "よいお年…\nGood year!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Have a happy New Year!",
+      "note": "「よいお年を」にいちばん近い言い方。\n年末に別れる時に使えます。",
+      "casual": 3
+    },
+    {
+      "en": "Happy holidays!",
+      "note": "クリスマスから年始まで\nまとめて使える季節のあいさつです。",
+      "casual": 3
+    },
+    {
+      "en": "Enjoy the holidays!",
+      "note": "「お休み楽しんでね！」。別れ際に\nHave a happy New Year! と一緒にどうぞ。",
+      "casual": 3
+    },
+    {
+      "lead": "仕事相手には！",
+      "en": "Best wishes for 2027.",
+      "note": "「よいお年をお迎えください」の丁寧版。\n仕事のメールやカードの締めに。",
+      "casual": 1
+    }
+  ],
+  "caption": "「よいお年を！」英語で言えますか？\n\n年内最後に会う人に言いたいこの一言。英語でも、別れ際にひと言添えるだけで印象がぐっと良くなります。\n\n友達には Have a happy New Year!、仕事のメールなら Best wishes for 2027. がおすすめ！\n\n年内最後に使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#年末"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "年内最後は\nHave a happy New Year!"
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-19",
+  "phrase": "窓側の席にできますか？",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「窓側の席に\nできますか？」",
+    "sub": "旅行前に保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「窓側の席にできますか？」",
+    "body": "長いフライトは、\n窓側か通路側かで\n快適さがぜんぜん違いますよね。\n\nでもカウンターで\nどう頼めばいいか迷っちゃう…",
+    "chara": "surprised",
+    "chara_says": "窓…ウィンドウ…\nWindow, OK?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Can I get a window seat?",
+      "note": "「窓側の席にできますか？」。\nチェックインカウンターでそのまま使えます。",
+      "casual": 2
+    },
+    {
+      "lead": "短く言うなら！",
+      "en": [
+        "Window seat, please.",
+        "Aisle seat, please."
+      ],
+      "note": "通路側は aisle（アイル）。\ns は発音しないので注意！",
+      "casual": 3
+    },
+    {
+      "en": "Can we sit together?",
+      "note": "「一緒に座れますか？」。\n家族や友達と旅行する時に必須です。",
+      "casual": 3
+    },
+    {
+      "lead": "機内で隣の人に！",
+      "en": "Could we switch seats?",
+      "note": "「席を替わってもらえませんか？」。\n最初に Excuse me, をつけると丁寧です。",
+      "casual": 2
+    }
+  ],
+  "caption": "「窓側の席にできますか？」英語で言えますか？\n\n年末年始のフライト前に保存しておきたい、座席のお願いフレーズ。カウンターでも機内でもそのまま使えます。\n\nカウンターでは Can I get a window seat?、短く言うなら Window seat, please. がおすすめ！\n\nあなたは窓側派？通路側派？使ってみたいのは 1〜4 のどれ？コメントで教えてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#空港英語"
+  ],
+  "reel": {
+    "hook": "「窓側の席にできますか？」英語で言うと？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「窓側の席にできますか？」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "smug",
+  "summary_says": "次の旅行は\nWindow seat, please!"
+}
