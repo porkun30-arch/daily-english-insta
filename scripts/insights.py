@@ -13,6 +13,16 @@ from datetime import date, datetime, timedelta
 
 from common import JST, ROOT, ig_env, ig_request
 
+_reported: set[str] = set()
+
+
+def report(where: str, err: Exception) -> None:
+    """取得に失敗した理由をログに残す（同じ内容は1回だけ）。指標が空欄になる原因を追えるようにする。"""
+    msg = str(err)[:400]
+    if msg not in _reported:
+        _reported.add(msg)
+        print(f"::warning::insights {where}: {msg}")
+
 METRICS = ["reach", "saved", "shares", "likes", "comments", "total_interactions", "views"]
 OUT = ROOT / "analytics"
 
@@ -22,15 +32,26 @@ def media_insights(mid: str) -> dict:
         data = ig_request("GET", f"{mid}/insights", {"metric": ",".join(METRICS)})["data"]
         return {d["name"]: d["values"][0]["value"] if "values" in d else d.get("total_value", {}).get("value")
                 for d in data}
-    except RuntimeError:
+    except RuntimeError as e:
+        report(f"{mid} (まとめて取得)", e)
         out = {}
         for m in METRICS:  # 一部の指標が未対応の場合は1つずつ取得
             try:
                 d = ig_request("GET", f"{mid}/insights", {"metric": m})["data"][0]
                 out[m] = d["values"][0]["value"] if "values" in d else d.get("total_value", {}).get("value")
-            except RuntimeError:
+            except RuntimeError as e:
+                report(f"{mid} {m}", e)
                 out[m] = None
         return out
+
+
+def _jst(ts: str | None) -> str | None:
+    if not ts:
+        return None
+    try:
+        return datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").astimezone(JST).strftime("%Y-%m-%d %H:%M")
+    except ValueError:
+        return ts
 
 
 def collect_posts() -> list[dict]:
@@ -54,6 +75,10 @@ def collect_posts() -> list[dict]:
                 "save_rate": round((m.get("saved") or 0) / reach * 100, 2) if reach else None,
                 "send_rate": round((m.get("shares") or 0) / reach * 100, 2) if reach else None,
                 "permalink": res[kind].get("permalink"),
+                # 振り返り用：公開時刻（JST）と表紙・リールのフック
+                "posted_at": _jst(res[kind].get("timestamp")),
+                "hook": (post.get("reel") or {}).get("hook") if kind == "reel"
+                else (post.get("cover") or {}).get("sub", "").replace("\n", ""),
             })
     return rows
 
