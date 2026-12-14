@@ -1,9 +1,12 @@
-date,kind,phrase,genre,level,has_experience,reach,saved,shares,likes,comments,total_interactions,views,save_rate,send_rate,permalink
-2026-11-14,carousel,なるほどね,会議,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DfxB3JCGHlz/
-2026-11-24,carousel,荷物を預かってもらえますか？,旅行,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgG8yXnD_mU/
-2026-11-25,carousel,もう一回言ってもらえますか？,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgJrlkelyyF/
-2026-11-26,carousel,よかったね！,日常,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgMK3CqoOua/
-2026-11-27,carousel,予約したはずなんですが,旅行,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgOvuo_Gzdr/
-2026-11-28,carousel,ちょっといいですか？,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgRStvBlaVK/
-2026-11-29,carousel,ゆっくり話してもらえますか？,日常,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgTxYagm2hi/
-2026-12-11,carousel,持ち帰って検討します,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgzlaK-jCMr/
+date,kind,phrase,genre,level,has_experience,reach,saved,shares,likes,comments,total_interactions,views,save_rate,send_rate,permalink,posted_at,hook
+2026-11-14,carousel,なるほどね,会議,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DfxB3JCGHlz/,2026-11-15 23:47,英語で言えますか？
+2026-11-24,carousel,荷物を預かってもらえますか？,旅行,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgG8yXnD_mU/,2026-11-24 12:06,旅行前に保存して！
+2026-11-25,carousel,もう一回言ってもらえますか？,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgJrlkelyyF/,2026-11-25 13:33,会議で使える！
+2026-11-26,carousel,よかったね！,日常,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgMK3CqoOua/,2026-11-26 12:45,すぐ出てきますか？
+2026-11-27,carousel,予約したはずなんですが,旅行,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgOvuo_Gzdr/,2026-11-27 12:46,年末年始の旅行前に保存して！
+2026-11-28,carousel,ちょっといいですか？,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgRStvBlaVK/,2026-11-28 12:30,英語で言えますか？
+2026-11-29,carousel,ゆっくり話してもらえますか？,日常,やさしい,False,,,,,,,,,,https://www.instagram.com/p/DgTxYagm2hi/,2026-11-29 11:36,便利すぎる！
+2026-12-11,carousel,持ち帰って検討します,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/DgzlaK-jCMr/,2026-12-11 20:07,すぐ出てきますか？
+2026-12-12,carousel,部屋の暖房がつかないんですが,旅行,ふつう,False,,,,,,,,,,https://www.instagram.com/p/Dg2MkMgjGu_/,2026-12-12 20:28,旅行前に保存して！
+2026-12-13,carousel,今年あっという間だったね,日常,ふつう,False,,,,,,,,,,https://www.instagram.com/p/Dg4iX4-l9Xu/,2026-12-13 18:17,英語で言えますか？
+2026-12-14,carousel,今年もお世話になりました,会議,ふつう,False,,,,,,,,,,https://www.instagram.com/p/Dg7J49kGjuZ/,2026-12-14 18:40,年末の会議で使える！
