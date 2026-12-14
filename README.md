@@ -47,6 +47,7 @@ Instagram **@daily_english_tsubasa** を AI 社員チームで運用するリポ
 3. 「API setup with Unified login」で設定を作成 → Instagram アカウントを Instagram テスターとして追加し、
    Instagram の「アプリとウェブサイト → テスターへのご招待」で承認
 4. 「トークンを生成」→ Secret `IG_ACCESS_TOKEN` に登録（`EAA…` で始まる → graph.facebook.com を自動で使用）
+   - **インサイト（リーチ・保存・送信）の取得には、インサイト閲覧の権限（`instagram_manage_insights`。画面によっては `instagram_business_manage_insights`）を付けてトークンを生成する**。付いていないと sync のログに `(#10) Application does not have permission for this action` が出て、insights.csv の指標が空欄になる
 5. Secret `IG_USER_ID` = Instagram アカウントID（アプリ画面のアカウント名の下の数字）
 6. **Actions → publish → Run workflow（kind=whoami）** で接続とトークン期限を確認
 
