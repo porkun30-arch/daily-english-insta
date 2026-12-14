@@ -9,11 +9,12 @@ Instagram @daily_english_tsubasa の投稿を AI 社員チームで生成・管�
 | 編集部 | 編集長（メイン） | `.claude/commands/generate-week.md` | 土 7:40 |
 | 編集部 | 英語校閲 | `.claude/agents/proofreader.md` | 編集長が呼ぶ |
 | マーケティング部 | リサーチャー | `.claude/agents/researcher.md`（`/research-week`） | 水 20:38 |
-| マーケティング部 | アナリスト | `.claude/agents/analyst.md` | 編集長が最初に呼ぶ |
+| グロース部 | アナリスト | `.claude/agents/analyst.md` | 編集長が最初に呼ぶ |
+| グロース部 | 戦略担当（リーチ戦略） | `.claude/agents/strategist.md` | 編集長がアナリストの次に呼ぶ |
 
 ## コミットのルール
 - 投稿（`queue/`）は **必ず `week/<月曜の日付>` ブランチ**で作り push する。main に直接入れない（PR は Actions が自動作成）
-- 例外：リサーチャーの `research/<日付>.md` とアナリストの `analytics/summary.md` は main に直接コミットしてよい
+- 例外：リサーチャーの `research/<日付>.md`、アナリストの `analytics/summary.md`、戦略担当の `strategy/<月曜の日付>.md` は main に直接コミットしてよい
 - `inbox/` `analytics/insights.csv` `analytics/account.json` `research/comments.md` は Actions が自動生成する。手で編集しない
 
 ## アカウントの方針
@@ -89,6 +90,7 @@ Instagram @daily_english_tsubasa の投稿を AI 社員チームで生成・管�
 - `posted/<日付>/` 投稿済み（result.json に media_id）
 - `analytics/` insights.csv・account.json・media_kit.md（自動）／ summary.md（アナリスト）
 - `research/` <日付>.md（リサーチャー）／ comments.md（自動）
+- `strategy/` <月曜の日付>.md（戦略担当。その週の戦略・実験・編集長への指示）
 - `inbox/experiences.md` 未使用の体験談（自動）
 - `templates/style.json` デザイン・締めスライドの文言・投稿時刻・音声設定
 - `templates/backgrounds/` 背景写真（つばさが追加） ／ `templates/fonts/` フォント（setup-fonts ワークフローで取得）

@@ -5,7 +5,7 @@ Instagram **@daily_english_tsubasa** を AI 社員チームで運用するリポ
 - 毎朝 7:00：カルーセル（7〜9枚・過去投稿と同じデザイン）を自動投稿
 - 火・木・土 21:00：音声付きリールを自動投稿
 - 水曜：リサーチャーがネタ候補と「体験談の呼び水」Issue を作成
-- 土曜：アナリストが分析 → 編集長が7本作成 → 英語校閲 → PR
+- 土曜：グロース部（アナリストが分析 → 戦略担当が今週の戦略と実験を決める）→ 編集長が戦略に沿って7本作成 → 英語校閲 → PR
 - つばさの仕事：**体験談をメモ／PR を確認してマージ**だけ
 
 ```
@@ -13,7 +13,7 @@ Instagram **@daily_english_tsubasa** を AI 社員チームで運用するリポ
 水 20:38  [Claude] リサーチャー → research/*.md → 「ネタ候補」Issue 自動作成
 水〜金    [つばさ] Issue に体験談を一言コメント（いつでも「体験談」Issue も作れる）
 土 06:00  [Actions] 反応データ・体験談を inbox/ に取り込み
-土 07:40  [Claude] アナリスト → 編集長 → 英語校閲 → week/* ブランチに push
+土 07:40  [Claude] アナリスト → 戦略担当 → 編集長 → 英語校閲 → week/* ブランチに push
           [Actions] 画像・リール動画を生成して PR 作成
 〜月 07:00 [つばさ] スマホで確認、体験談なしの日は追記 → マージ
 毎日      [Actions] 07:00 カルーセル / 火木土 21:00 リール
@@ -99,7 +99,7 @@ Instagram **@daily_english_tsubasa** を AI 社員チームで運用するリポ
 |---|---|
 | `CLAUDE.md` | 方針・体験談ルール・品質ルール（AI 社員が毎回読む） |
 | `.claude/commands/` | 編集長 `/generate-week`、`/research-week` |
-| `.claude/agents/` | 英語校閲・アナリスト・リサーチャー |
+| `.claude/agents/` | 英語校閲・アナリスト・戦略担当・リサーチャー |
 | `scripts/render.py` | post.json → カルーセル画像 |
 | `scripts/make_reel.py` | post.json → 音声付きリール（`--silent` で音声なし確認） |
 | `scripts/publish.py` | Instagram へ投稿 |
