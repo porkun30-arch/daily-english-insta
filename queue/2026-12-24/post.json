@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-24",
+  "phrase": "そっちもね！",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「そっちもね」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「そっちもね！」",
+    "body": "「Merry Christmas!」って\n言われたら、とっさに\n同じ言葉をオウム返し…\n\nそれでもOKですが、\n返し方を知っておくと\nぐっと自然になりますよね。",
+    "chara": "surprised",
+    "chara_says": "Merry Christmas!…\nえっと、Me too!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "You too!",
+      "note": "いちばんシンプルな返し。\nMe too! ではなく You too! が自然です。",
+      "tip": {
+        "en": "Have a nice weekend! → You too!",
+        "ja": "週末や休み前のあいさつにも使えます"
+      },
+      "casual": 3
+    },
+    {
+      "en": "Same to you!",
+      "note": "「あなたにも同じことを！」。\nYou too! と同じように、誰にでも使えます。",
+      "casual": 3
+    },
+    {
+      "lead": "ていねいに返すなら！",
+      "en": "And to you!",
+      "note": "「あなたにも（よいクリスマスを）」。\n目上の人やお店の人にもぴったりです。",
+      "casual": 2
+    },
+    {
+      "lead": "ノリよく返すなら！",
+      "en": "Right back at you!",
+      "note": "「そっちこそ！」くらいのノリ。\n友達や同僚にノリよく返す時に。",
+      "casual": 4
+    }
+  ],
+  "caption": "「そっちもね！」英語で言えますか？\n\nMerry Christmas! と言われたら、なんて返しますか？ Me too! と言ってしまいがちですが、ここは You too! です。\n\n迷ったら You too!、ていねいに返すなら And to you! がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#クリスマス"
+  ],
+  "reel": {
+    "hook": "Merry Christmas! って言われたら、なんて返す？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「そっちもね！」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "happy",
+  "summary_says": "今年のクリスマスは\nYou too! で返す！"
+}

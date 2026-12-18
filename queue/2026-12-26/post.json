@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "phrase": "やっと休みだ〜！",
+  "genre": "日常",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「やっと\n休みだ〜！」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「やっと休みだ〜！」",
+    "body": "年末の仕事を終えて\n「やっと休みだ〜！」\nって言いたい瞬間。\n\nでも英語だと\nHoliday! しか出てこない…",
+    "chara": "trouble",
+    "chara_says": "やっと休み…\nI'm holiday!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I'm finally off work!",
+      "note": "「やっと休みだ！」。\noff work は「仕事が休み」。",
+      "casual": 4
+    },
+    {
+      "en": "I'm officially on vacation!",
+      "note": "officially で「ついに休み突入！」の感じに。\nイギリス英語なら on holiday です。",
+      "casual": 4
+    },
+    {
+      "lead": "仕事納めの日に！",
+      "en": "I'm done for the year.",
+      "note": "「今年の仕事はこれでおしまい」。\n職場の人にも言いやすい言い方です。",
+      "casual": 3
+    },
+    {
+      "lead": "テンション高めに！",
+      "en": "No work till next year!",
+      "note": "「来年まで仕事なし！」。\n仲のいい友達に言いたいひと言です。",
+      "casual": 5
+    }
+  ],
+  "caption": "「やっと休みだ〜！」英語で言えますか？\n\n仕事納め・冬休みに言いたいひと言。I'm holiday! とは言わないので注意です。\n\n友達には I'm finally off work!、職場では I'm done for the year. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#冬休み",
+    "#仕事納め"
+  ],
+  "reel": {
+    "hook": "仕事納めの日、英語でなんて言う？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「やっと休みだ〜！」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "happy",
+  "summary_says": "仕事納めの日は\nI'm finally off work!"
+}

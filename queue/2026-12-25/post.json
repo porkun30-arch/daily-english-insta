@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "phrase": "お腹が痛いんですが",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「お腹が\n痛いんですが」",
+    "sub": "旅行中に見返せるように\n保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「お腹が痛いんですが」",
+    "body": "旅行先で食べすぎたり、\n寒さで体調をくずしたり。\n\nいざ薬局やホテルで\n伝えようとしても、\n言葉が出てこなくて焦りますよね。",
+    "chara": "trouble",
+    "chara_says": "お腹が痛い…\nお腹って英語で何？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I have a stomachache.",
+      "note": "「お腹が痛いです」の基本の言い方。\nstomach は「スタマック」と発音します。",
+      "casual": 3
+    },
+    {
+      "en": "I'm not feeling well.",
+      "note": "「体調がよくないです」。\nどこが悪いか言いにくい時にも使えます。",
+      "casual": 2
+    },
+    {
+      "lead": "薬局で！",
+      "en": "I have an upset stomach.",
+      "note": "「お腹の調子が悪いです」。\n胃のむかつきや、お腹をくだした時に。",
+      "tip": {
+        "en": "Anything for an upset stomach?",
+        "ja": "「お腹の不調に効くものはありますか？」"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "ホテルのフロントで！",
+      "en": "I need a pharmacy.",
+      "note": "「薬局に行きたいんですが」。\nアメリカでは drugstore もよく使います。",
+      "tip": {
+        "en": "Is there a pharmacy nearby?",
+        "ja": "「近くに薬局はありますか？」と聞いてもOK"
+      },
+      "casual": 3
+    }
+  ],
+  "caption": "「お腹が痛いんですが」英語で言えますか？\n\n海外旅行先の薬局やホテルで、体調の悪さを伝えるフレーズ。いざという時に焦らないように、出発前に見ておくと安心です。\n\nまずは I have a stomachache.、薬局では Do you have anything for an upset stomach? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#海外旅行準備"
+  ],
+  "summary_chara": "idea",
+  "summary_says": "旅行前に\nI have a stomachache. 覚えた！"
+}
