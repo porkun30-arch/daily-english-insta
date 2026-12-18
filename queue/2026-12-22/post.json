@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-22",
+  "phrase": "これ、頼んでないんですが",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "templates/backgrounds/travel_hongkong_food_magnets.jpg",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「これ、頼んで\nないんですが」",
+    "sub": "旅行に行く人に\n送ってあげて！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「これ、頼んでないんですが」",
+    "body": "海外のレストランで\n頼んでない料理が来ても、\nなんて言えばいいかわからず\nそのまま食べちゃう…\n\nなんてこと、ありませんか？",
+    "chara": "surprised",
+    "chara_says": "これ頼んでない…\nNo order!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "まずは確認から！",
+      "en": "Sorry, is this for us?",
+      "note": "「すみません、これうちのテーブルですか？」。\n確認する形なので、いちばん角が立ちません。",
+      "casual": 3
+    },
+    {
+      "en": "I didn't order this.",
+      "note": "「これ、頼んでないです」。\n少し強いので、下の言い方がおすすめ。",
+      "tip": {
+        "en": "I don't think I ordered this.",
+        "ja": "「頼んでないと思うんですが」とやわらかく"
+      },
+      "casual": 3
+    },
+    {
+      "en": "There's been a mix-up.",
+      "note": "mix-up は「取り違え」。\n頭に I think をつけるとやわらかく。",
+      "casual": 2
+    },
+    {
+      "lead": "頼んだものを伝えるなら！",
+      "en": "I ordered the chicken.",
+      "note": "「頼んだのはチキンなんですが」。\nthe のあとを自分の料理に変えて使えます。",
+      "casual": 3
+    }
+  ],
+  "caption": "「これ、頼んでないんですが」英語で言えますか？\n\n海外旅行のレストランで、頼んでない料理が来た時。言えずにそのまま食べちゃう前に、角を立てずに伝えられるフレーズです。\n\nまずは Sorry, is this for us? と確認するのがおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#レストラン英語"
+  ],
+  "reel": {
+    "hook": "海外のレストランで、頼んでない料理が来たら？",
+    "phrase_indexes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reel_caption": "「これ、頼んでないんですが」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "smug",
+  "summary_says": "次からは\nSorry, is this for us?"
+}

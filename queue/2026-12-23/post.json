@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-23",
+  "phrase": "話についていけてないです",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「話について\nいけてないです」",
+    "sub": "会議で使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「話についていけてないです…」",
+    "body": "英語の会議で\n途中から話がわからなくなって、\nそのまま黙ってうなずいちゃう…\n\n聞き取れないんじゃなくて、\n内容が追えない時ってありますよね。",
+    "chara": "trouble",
+    "chara_says": "うなずいてるけど…\n実はわかってない…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I'm not quite following.",
+      "note": "「ちょっと話についていけていません」。\n丁寧なので、会議でそのまま使えます。",
+      "casual": 2
+    },
+    {
+      "en": "Could we back up a bit?",
+      "note": "「少し前に戻ってもらえますか？」。\n話を少し戻してほしい時に。",
+      "casual": 3
+    },
+    {
+      "en": "Could you sum that up?",
+      "note": "「今の話、まとめてもらえますか？」。\n内容を整理してほしい時に。",
+      "casual": 2
+    },
+    {
+      "lead": "同僚にカジュアルに！",
+      "en": "Sorry, you lost me there.",
+      "note": "「ごめん、そこでわからなくなった」。\n同僚との打ち合わせ向けです。",
+      "casual": 4
+    }
+  ],
+  "caption": "「話についていけてないです」英語で言えますか？\n\n英語の会議・オンライン会議で、途中から内容が追えなくなった時。黙ってうなずくより、ひと言で止めたほうがお互いのためです。\n\n会議なら I'm not quite following.、同僚となら Sorry, you lost me there. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語会議"
+  ],
+  "summary_chara": "idea",
+  "summary_says": "わからなくなったら\nI'm not quite following."
+}

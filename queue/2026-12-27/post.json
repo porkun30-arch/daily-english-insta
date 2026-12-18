@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "phrase": "特に何もしてないよ",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「特に何も\nしてないよ」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「特に何もしてないよ」",
+    "body": "休み明けに\n「What did you do for Christmas?」\nと聞かれて、\n特に何もしてないと\n答えに困っちゃう…\n\nそんな時の返し方です。",
+    "chara": "trouble",
+    "chara_says": "何もしてない…\nI did nothing…?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Nothing special.",
+      "note": "「特に何も」のいちばんシンプルな言い方。\n誰に聞かれても使えます。",
+      "casual": 3
+    },
+    {
+      "en": "Not much, really.",
+      "note": "really をつけると「まあ、特にね」と\n軽く流す感じになります。",
+      "casual": 4
+    },
+    {
+      "en": "I just stayed home.",
+      "note": "「家にいたよ」。\n一言そえると会話が続きます。",
+      "casual": 3
+    },
+    {
+      "en": "Just the usual.",
+      "note": "「いつもどおりかな」。\n気楽に返したい時に。",
+      "tip": {
+        "en": "Just the usual. How about you?",
+        "ja": "最後に聞き返すと、会話が続きます"
+      },
+      "casual": 4
+    }
+  ],
+  "caption": "「特に何もしてないよ」英語で言えますか？\n\nWhat did you do for Christmas? と聞かれたら、なんて答えますか？ 特に何もしてなくても大丈夫。短く返して、聞き返すのがコツです。\n\nまずは Nothing special.、会話を続けるなら Just the usual. How about you? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#冬休み",
+    "#年末年始"
+  ],
+  "summary_chara": "smug",
+  "summary_says": "聞き返しまでセットで\n会話を続ける！"
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-21",
+  "phrase": "特にないです",
+  "genre": "会議",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「特に\nないです」",
+    "sub": "会議で使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「特にないです」",
+    "body": "会議の最後に\n「Any questions?」と聞かれて、\nとっさに No. だけ…\n\nちょっとそっけなく\n聞こえちゃいますよね。",
+    "chara": "trouble",
+    "chara_says": "Any questions?…\nNo. で終わっちゃう…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Nothing from me.",
+      "note": "「私からは特にないです」。\nNothing from me, thanks. と\nthanks をそえると、ぐっと感じよく。",
+      "casual": 3
+    },
+    {
+      "en": "No questions on my end.",
+      "note": "「こちらからは質問ありません」。\non my end は「私の側では」。\n会議やメールでよく使います。",
+      "casual": 2
+    },
+    {
+      "en": "I think that covers it.",
+      "note": "「これで全部だと思います」。\n話が出つくした時に、会議を締められます。",
+      "casual": 2
+    },
+    {
+      "lead": "同僚との打ち合わせなら！",
+      "en": "I'm all good.",
+      "note": "「大丈夫、ないよ」くらいの軽さ。\n身内の打ち合わせ向けです。",
+      "casual": 4
+    }
+  ],
+  "caption": "「特にないです」英語で言えますか？\n\n英語の会議で Any questions? と聞かれたら、No. だけで終わらせないのがポイント。ひと言そえるだけで感じよく聞こえます。\n\n会議なら Nothing from me, thanks.、同僚との打ち合わせなら I'm all good. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語会議"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "次の会議は\nNothing from me, thanks!"
+}
