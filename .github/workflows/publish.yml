@@ -1,6 +1,8 @@
 name: publish
 # 毎朝 7:00 カルーセル / 火木土 21:00 リール（JST）
 # Actions は定刻から遅れることがあるため 20 分前に起動し、スクリプト内で定刻まで待つ
+# 日付をまたいで遅れても本来の日の投稿を出すよう、起動予定時刻を --scheduled-at で渡す
+# （cron の時刻を変えるときは、下の --scheduled-at も同じ時刻に直す）
 on:
   schedule:
     - cron: "40 21 * * *"      # 06:40 JST 毎日 → carousel
@@ -41,10 +43,10 @@ jobs:
             echo "args=${{ inputs.date && format('--date {0}', inputs.date) || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "40 21 * * *" ]; then
             echo "kind=carousel" >> $GITHUB_OUTPUT
-            echo "args=--wait-until 07:00" >> $GITHUB_OUTPUT
+            echo "args=--wait-until 07:00 --scheduled-at 06:40" >> $GITHUB_OUTPUT
           else
             echo "kind=reel" >> $GITHUB_OUTPUT
-            echo "args=--wait-until 21:00" >> $GITHUB_OUTPUT
+            echo "args=--wait-until 21:00 --scheduled-at 20:40" >> $GITHUB_OUTPUT
           fi
 
       - name: Publish
