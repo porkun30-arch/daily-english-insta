@@ -4,6 +4,8 @@
     python scripts/publish.py carousel [--date YYYY-MM-DD] [--wait-until 07:00] [--dry-run]
     python scripts/publish.py reel     [--date YYYY-MM-DD] [--wait-until 21:00] [--dry-run]
     python scripts/publish.py whoami      # トークンとアカウントIDの確認
+    定時実行では --scheduled-at 06:40 のように cron の起動予定時刻（JST）を渡す。
+    Actions の起動が遅れて日付をまたいでも、本来の日の投稿を出すため。
 
 環境変数: IG_ACCESS_TOKEN, IG_USER_ID, PAGES_BASE_URL（例 https://<user>.github.io/daily-english-insta）
 カルーセル公開後は queue/<日付> を posted/<日付> に移動する（コミットは workflow 側）。
@@ -15,12 +17,29 @@ import json
 import shutil
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import requests
 
-from common import JST, ROOT, ig_env, ig_request, load_post, today_jst
+from common import JST, ROOT, ig_env, ig_request, load_post, load_style, today_jst
+
+
+def scheduled_date(hhmm: str, now: datetime, weekdays: list[int] | None = None) -> str:
+    """起動予定時刻 hhmm（JST）のうち、now 以前で一番新しいものの日付を返す。
+
+    weekdays は月=0…日=6。渡すとその曜日だけを対象にする（リール用）。
+    例：20:40 予定の火曜の実行が水曜 01:00 に始まっても、火曜の日付になる。
+    """
+    h, m = map(int, hhmm.split(":"))
+    slot = now.astimezone(JST).replace(hour=h, minute=m, second=0, microsecond=0)
+    if slot > now:
+        slot -= timedelta(days=1)
+    for _ in range(7):
+        if weekdays is None or slot.weekday() in weekdays:
+            return slot.strftime("%Y-%m-%d")
+        slot -= timedelta(days=1)
+    raise ValueError(f"曜日の指定が不正です: {weekdays}")
 
 
 def wait_until(hhmm: str | None):
@@ -147,6 +166,7 @@ def main():
     ap.add_argument("kind", choices=["carousel", "reel", "whoami"])
     ap.add_argument("--date")
     ap.add_argument("--wait-until")
+    ap.add_argument("--scheduled-at", help="定時実行の起動予定時刻 HH:MM（JST）。--date が優先")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
@@ -169,6 +189,13 @@ def main():
         return
 
     d = a.date or today_jst()
+    if a.scheduled_at and not a.date:
+        weekdays = load_style()["reel_weekdays"] if a.kind == "reel" else None
+        d = scheduled_date(a.scheduled_at, datetime.now(JST), weekdays)
+        if d != today_jst():
+            print(f"::warning::起動が遅れて日付をまたぎました。{d} の投稿として処理します。")
+            a.wait_until = None  # 予定時刻は過ぎているので待たない
+    print(f"対象日: {d}（{a.kind}）")
     if a.kind == "carousel":
         folder = ROOT / "queue" / d
         if not folder.exists():

@@ -120,4 +120,4 @@ python scripts/make_reel.py --silent samples/2026-11-17   # ffmpeg が必要
 - **画像URLにアクセスできません**：Pages の設定と `PAGES_BASE_URL` を確認
 - **トークン期限切れ**：手順2で再発行して `IG_ACCESS_TOKEN` を上書き
 - **ハッシュタグ関連のエラー**：6個以上入っていないか確認（上限5）
-- 投稿時刻・リール曜日を変える：`publish.yml` の cron と `style.json` の `reel_weekdays`
+- 投稿時刻・リール曜日を変える：`publish.yml` の cron と `--scheduled-at`（同じ時刻の JST）、`style.json` の `reel_weekdays`
