@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-02",
+  "phrase": "本年もよろしくお願いいたします",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「本年もよろしく\nお願いいたします」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「本年もよろしく\nお願いいたします」",
+    "body": "仕事始めの英語メールや会議で\n最初のひと言に迷いませんか？\n\n「よろしくお願いします」は\nそのまま英語にできないんです。",
+    "chara": "trouble",
+    "chara_says": "よろしく…\nPlease regards!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "メールで丁寧に！",
+      "en": "I look forward to ~.",
+      "note": "「〜を楽しみにしています」。\nworking with you で「よろしく」に。",
+      "example": {
+        "en": "I look forward to working with you again this year.",
+        "ja": "本年もよろしくお願いいたします。"
+      },
+      "casual": 1
+    },
+    {
+      "lead": "会議の司会なら！",
+      "en": "Happy New Year, team!",
+      "note": "「みなさん、あけましておめでとう」。\n司会やリーダーが会議の最初に。",
+      "casual": 2
+    },
+    {
+      "lead": "チームに向けて！",
+      "en": "Let's have a great year!",
+      "note": "「今年もいい1年にしましょう！」。\nチームに向けて前向きに言いたい時に。",
+      "casual": 3
+    },
+    {
+      "lead": "同僚に軽く！",
+      "en": "Good to be back!",
+      "note": "「休み明け、ただいま！」くらいの\n軽いあいさつ。場を和ませるひと言に。",
+      "casual": 3
+    }
+  ],
+  "caption": "「本年もよろしくお願いいたします」英語で言えますか？\n\n仕事始めの英語メール・会議で、最初に言いたいひと言。「よろしくお願いします」はそのまま訳せないので、「一緒に働くのを楽しみにしています」と言いかえるのがコツです。\n\nメールなら I look forward to working with you again this year.、会議の第一声は Happy New Year, team! がおすすめ！ 1/4 の仕事始め前に保存しておくと安心です。\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語メール",
+    "#仕事始め"
+  ],
+  "reel": {
+    "hook": "仕事始めの第一声、英語でなんて言う？",
+    "phrase_indexes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「本年もよろしくお願いいたします」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "smug",
+  "summary_says": "仕事始めのメールは\nI look forward to ~!"
+}

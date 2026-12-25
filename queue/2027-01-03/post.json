@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-03",
+  "phrase": "今年の目標は〜",
+  "genre": "日常",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「今年の\n目標は〜」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「今年の目標は〜」",
+    "body": "新年に「今年の目標は？」\nと英語で聞かれたら。\n\n言いたいことはあるのに、\n最初の形が出てこない…\nってなりますよね。",
+    "chara": "trouble",
+    "chara_says": "今年の目標…\nThis year target is!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "My resolution is to ~.",
+      "note": "「今年の抱負は〜です」。resolution\nは「始める／やめる」と決めた習慣のこと。",
+      "example": {
+        "en": "My New Year's resolution is to exercise more.",
+        "ja": "今年の抱負は、もっと運動すること。"
+      },
+      "casual": 3
+    },
+    {
+      "en": "This year, I'm going to ~.",
+      "note": "「今年は〜するつもり」。\ngoing to で、もう決めていることを。",
+      "casual": 3
+    },
+    {
+      "lead": "軽めに言うなら！",
+      "en": "I'm hoping to ~ this year.",
+      "note": "「今年は〜できたらいいな」。\nhoping で控えめ・軽めに言えます。",
+      "example": {
+        "en": "I'm hoping to travel more this year.",
+        "ja": "今年はもっと旅行できたらいいな。"
+      },
+      "casual": 3
+    },
+    {
+      "en": "My goal for 2027 is to ~.",
+      "note": "「2027年の目標は〜です」。\ngoal は具体的な目標に使いやすいです。",
+      "example": {
+        "en": "My goal for 2027 is to read 10 books in English.",
+        "ja": "2027年の目標は、英語の本を10冊読むこと。"
+      },
+      "casual": 3,
+      "lead": "具体的な目標なら！"
+    }
+  ],
+  "caption": "「今年の目標は〜」英語で言えますか？\n\n新年の抱負を英語で言う時の形。resolution は「始める／やめる」と決めた習慣、goal は具体的な目標、I'm hoping to ~ は「できたらいいな」の軽い言い方です。\n\n具体的な目標なら My goal for 2027 is to ~. がおすすめ！\n\nMy goal for 2027 is to ~. の形で、今年の目標を英語で 1 行コメントしてみてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#新年の抱負",
+    "#今年の目標"
+  ],
+  "summary_chara": "idea",
+  "summary_says": "今年の目標を\n英語で言ってみる！"
+}

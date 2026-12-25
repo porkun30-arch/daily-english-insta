@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "phrase": "あけましておめでとう",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「あけまして\nおめでとう」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「あけましておめでとう」",
+    "body": "Happy New Year! と言われて、\nとっさに返したいのに…\n\nA Happy New Year!\nって言っていいんだっけ？\nと迷ってしまいますよね。",
+    "chara": "surprised",
+    "chara_says": "A Happy New Year!?\nA はいるの…？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Happy New Year!",
+      "note": "「あけましておめでとう！」。\nA は付けず、これだけでOKです。",
+      "tip": {
+        "en": "Happy New Year to you, too!",
+        "ja": "too を付けて返すと「あなたもね」に"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "SNSやメッセージで！",
+      "en": "Happy 2027!",
+      "note": "「2027年おめでとう！」。\n友達へのメッセージやSNSで気軽に。",
+      "casual": 4
+    },
+    {
+      "lead": "ひと言そえるなら！",
+      "en": "Have a great year!",
+      "note": "「いい1年にしてね！」。\nあいさつのあとに添えるひと言。",
+      "casual": 3
+    },
+    {
+      "lead": "乾杯しながら！",
+      "en": "Cheers to 2027!",
+      "note": "「2027年に乾杯！」。\n新年のパーティーで乾杯する時に。",
+      "casual": 4
+    }
+  ],
+  "caption": "「あけましておめでとう」英語で言えますか？\n\nHappy New Year! と言われたら、どう返しますか？ 実は A Happy New Year! と単独で言うのはちょっと不自然なんです。\n\n返すなら Happy New Year to you!、ひと言そえるなら Have a great year! がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#お正月",
+    "#新年"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "A は付けずに\nHappy New Year!"
+}

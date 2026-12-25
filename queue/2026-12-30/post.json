@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-30",
+  "phrase": "元日って開いてますか？",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "templates/backgrounds/travel_hongkong_food_magnets.jpg",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「元日って\n開いてますか？」",
+    "sub": "旅行中の友達に\n送ってあげて！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「元日って開いてますか？」",
+    "body": "日本だと元日も開いている\nお店が多いけれど、\n国や地域によっては\n休んだり早く閉まったりする\nお店もあるんです。\n\n行ってみたら閉まってた…は避けたいですよね。",
+    "chara": "trouble",
+    "chara_says": "お店やってるかな…\nOpen? New Year?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Are you open on Jan 1?",
+      "note": "「1月1日って開いてますか？」。Jan 1 は\nJanuary first と読みます。",
+      "example": {
+        "en": "Are you open on New Year's Day?",
+        "ja": "元日って開いてますか？"
+      },
+      "casual": 3
+    },
+    {
+      "en": "What are your hours?",
+      "note": "「営業時間は？」。hours だけで\n「営業時間」の意味になります。",
+      "example": {
+        "en": "What are your hours on New Year's Day?",
+        "ja": "元日は何時から何時までですか？"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "大晦日に！",
+      "en": "What time do you close?",
+      "note": "「何時に閉まりますか？」。\n大晦日は早じまいのお店もあるので確認を。",
+      "casual": 3
+    },
+    {
+      "lead": "お休みだった時は！",
+      "en": "When do you open again?",
+      "note": "「次はいつ開きますか？」。\nお休みだった時に、次の営業日を聞けます。",
+      "casual": 3
+    }
+  ],
+  "caption": "「元日って開いてますか？」英語で言えますか？\n\n年末年始の海外旅行先のお店やレストランで。国や地域によっては元日に休んだり、早く閉まったりするお店もあるので、ひと言聞いておくと安心です。\n\nまずは Are you open on New Year's Day?、営業時間ごと聞くなら What are your hours? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#年末年始旅行"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "お店に行く前に\nAre you open on Jan 1?"
+}
