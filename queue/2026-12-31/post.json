@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-31",
+  "phrase": "もうすぐ年越しだね",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「もうすぐ\n年越しだね」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「もうすぐ年越しだね」",
+    "body": "海外の年越しカウントダウン。\n周りの人と盛り上がりたいのに、\n\n「もうすぐ年越しだね」が\n英語で出てこない…",
+    "chara": "trouble",
+    "chara_says": "年越し…\nYear cross!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "It's almost midnight!",
+      "note": "「もうすぐ0時だね！」。\nカウントダウン直前の定番のひと言です。",
+      "casual": 3,
+      "tip": {
+        "en": "It's almost New Year's!",
+        "ja": "「もうすぐ年越し！」はこの言い方でもOK"
+      }
+    },
+    {
+      "en": "The year's almost over!",
+      "note": "「今年ももう終わりだね！」。\nyear's は year is の短縮です。",
+      "casual": 4
+    },
+    {
+      "lead": "残り時間を言うなら！",
+      "en": "One more hour to go!",
+      "note": "「あと1時間！」。\nto go で「残り〜」の意味になります。",
+      "casual": 4
+    },
+    {
+      "lead": "みんなで盛り上がるなら！",
+      "en": "Countdown time!",
+      "note": "「カウントダウンの時間だよ！」。\nパーティーで盛り上げたい時に。",
+      "tip": {
+        "en": "Ten, nine, eight...",
+        "ja": "と数えて、0 で Happy New Year! と叫びます"
+      },
+      "casual": 4
+    }
+  ],
+  "caption": "「もうすぐ年越しだね」英語で言えますか？\n\n海外の年越しカウントダウンで、周りの人と盛り上がりたい時のひと言。\n\nまずは It's almost midnight!、みんなで数えるなら Countdown time! がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#年越し",
+    "#大晦日"
+  ],
+  "reel": {
+    "hook": "年越しのカウントダウン、英語でなんて言う？",
+    "phrase_indexes": [
+      0,
+      1,
+      3
+    ]
+  },
+  "reel_caption": "「もうすぐ年越しだね」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "happy",
+  "summary_says": "今年の年越しは\nIt's almost midnight!"
+}

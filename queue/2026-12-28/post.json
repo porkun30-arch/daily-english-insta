@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-28",
+  "phrase": "今年はここまでにしましょう",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「今年はここまでに\nしましょう」",
+    "sub": "年内最後の会議で\n使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「今年はここまでにしましょう」",
+    "body": "年内最後の英語の会議。\n最後にスマートに\n「今年はここまでにしましょう」\nと締めたいのに…\n\nThe end! しか浮かばない…",
+    "chara": "trouble",
+    "chara_says": "今年はここまで…\nThis year is end!?"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Let's wrap things up.",
+      "note": "「このへんで締めましょう」。\nwrap up は「締めくくる」の意味。",
+      "example": {
+        "en": "Let's wrap things up for the year.",
+        "ja": "今年はこのへんで締めましょう。"
+      },
+      "casual": 2
+    },
+    {
+      "en": "That's it for this year.",
+      "note": "「今年はこれで以上です」。\nシンプルに会議を終えたい時に。",
+      "casual": 3
+    },
+    {
+      "lead": "ねぎらいも添えて！",
+      "en": "Great work this year!",
+      "note": "「今年もお疲れさまでした！」。\n締めのひと言に添えると感じがいいです。",
+      "casual": 3
+    },
+    {
+      "lead": "仲のいいチームなら！",
+      "en": "Let's call it a year!",
+      "note": "「今年はここまで！」。call it a day\nのもじりで、冗談っぽい言い方です。",
+      "casual": 4
+    }
+  ],
+  "caption": "「今年はここまでにしましょう」英語で言えますか？\n\n仕事納めの英語の会議で、最後に言いたいひと言。The end! だとちょっと不自然なんです。\n\n会議なら Let's wrap things up.、仲のいいチームなら Let's call it a year! がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語会議",
+    "#仕事納め"
+  ],
+  "summary_chara": "smug",
+  "summary_says": "年内最後の会議は\nwrap up で締める！"
+}

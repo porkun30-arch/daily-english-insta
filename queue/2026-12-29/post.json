@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "phrase": "フライトが欠航になったんですが",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「欠航に\nなったんですが」",
+    "sub": "帰りの空港で見返せるように\n保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「フライトが\n欠航になったんですが」",
+    "body": "旅行の帰り、空港に着いたら\n掲示板に「CANCELED」の文字。\n\nカウンターで説明したいのに、\n頭が真っ白になりますよね。",
+    "chara": "surprised",
+    "chara_says": "帰りの便が欠航！？\nなんて言えば…"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "My flight got canceled.",
+      "note": "「フライトが欠航になりました」。canceled は\n「欠航」（CANCELLED と書く掲示板も）。",
+      "tip": {
+        "en": "What are my options?",
+        "ja": "「どうすればいいですか？」と続けると、代わりの便を案内してもらいやすいです"
+      },
+      "casual": 3
+    },
+    {
+      "en": "Is this flight delayed?",
+      "note": "「この便、遅れていますか？」。\ndelayed は「遅延」です。",
+      "casual": 3,
+      "lead": "遅れていそうな時は！"
+    },
+    {
+      "lead": "カウンターで丁寧に！",
+      "en": "Could you rebook me?",
+      "note": "「振り替えてもらえますか？」。\nrebook は「予約を取り直す」です。",
+      "example": {
+        "en": "Could you rebook me on the next flight?",
+        "ja": "次の便に振り替えてもらえますか？"
+      },
+      "casual": 2
+    },
+    {
+      "lead": "乗り継ぎがある時は！",
+      "en": "I have a connection.",
+      "note": "「乗り継ぎがあるんです」。\nconnection は「乗り継ぎ便」のことです。",
+      "example": {
+        "en": "Will I still make my connection?",
+        "ja": "乗り継ぎに間に合いますか？"
+      },
+      "casual": 3
+    }
+  ],
+  "caption": "「フライトが欠航になったんですが」英語で言えますか？\n\n海外旅行の帰りの空港で、まさかの欠航・遅延。カウンターで焦らないように、ひと言だけでも覚えておくと安心です。\n\nまずは My flight got canceled.、振り替えは Could you rebook me? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#空港英語"
+  ],
+  "reel": {
+    "hook": "帰りの便が欠航！空港カウンターでなんて言う？",
+    "phrase_indexes": [
+      0,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「フライトが欠航になったんですが」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "idea",
+  "summary_says": "欠航しても\nrebook で乗り切る！"
+}
