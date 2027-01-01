@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-10",
+  "phrase": "つまり〇〇ってことですよね？",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「つまり〇〇って\nことですよね？」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「つまり〇〇って\nことですよね？」",
+    "body": "英語の会議で、だいたいは\nわかったけど自信がない時。\n\nそのまま進むと、あとで\n「違った…！」となりがちですよね。",
+    "chara": "trouble",
+    "chara_says": "たぶんわかった…\nけど合ってる？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "丁寧に確かめるなら！",
+      "en": "Just to make sure, 〜?",
+      "note": "「念のため確認ですが、〜ですよね？」\n上司や取引先にも使える丁寧さです。",
+      "example": {
+        "en": "Just to make sure, the deadline is Friday?",
+        "ja": "念のためですが、締め切りは金曜ですよね？"
+      },
+      "casual": 2
+    },
+    {
+      "en": "Do you mean 〜?",
+      "note": "「〜という意味ですか？」。\n言葉の意味をピンポイントで確かめる時に。",
+      "casual": 2
+    },
+    {
+      "en": "So you're saying 〜?",
+      "note": "「つまり〜ってことですか？」。\n詰めている感じにならないよう柔らかく。",
+      "tip": {
+        "en": "Did I get that right?",
+        "ja": "最後に「合ってますか？」と添えると安心"
+      },
+      "casual": 3
+    },
+    {
+      "en": "In other words, 〜?",
+      "note": "「言いかえると〜ってこと？」。\n短く確認したい時のひと言です。",
+      "casual": 3
+    }
+  ],
+  "caption": "「つまり〇〇ってことですよね？」英語で言えますか？\n\n英語の会議で、内容を確認したい時に。「もう一回言って」ほどではないけど、だいたいわかった内容が合っているか確かめたい…そんな場面で使えます。\n\n丁寧に確かめるなら Just to make sure, 〜?、同僚となら So you're saying 〜? がおすすめ！ 連休明けの会議の前に保存しておくと安心です。\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語会議"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "自信がない時は\nJust to make sure で確認！"
+}

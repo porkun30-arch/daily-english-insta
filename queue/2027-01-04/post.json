@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-04",
+  "phrase": "休みはゆっくりできました？",
+  "genre": "会議",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「休みはゆっくり\nできました？」",
+    "sub": "休み明けの会議で\n使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「休みはゆっくり\nできました？」",
+    "body": "休み明けの英語の会議。\n始まる前のちょっとした雑談で\n何を言えばいいか迷いますよね。\n\n「休みどうでした？」のひと言で\n場がふっとなごみます。",
+    "chara": "trouble",
+    "chara_says": "ゆっくりできた？…\nSlowly…？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "会議の最初に丁寧に！",
+      "en": "How was your break?",
+      "note": "「休みはどうでしたか？」。\n上司や取引先にも使える聞き方です。",
+      "casual": 2
+    },
+    {
+      "en": "Did you do anything fun?",
+      "note": "「何か楽しいことしました？」。\n話を広げたい時のひと言です。",
+      "casual": 3
+    },
+    {
+      "en": "Did you get to relax?",
+      "note": "「ゆっくりできた？」にいちばん近い形。\nget to 〜 は「〜する機会があった」。",
+      "tip": {
+        "en": "Yeah, I just stayed home.",
+        "ja": "返す側は「家でのんびりしてたよ」でOK"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "同僚に軽く！",
+      "en": "Welcome back!",
+      "note": "「おかえり！」。休み明けの同僚に\n会った瞬間のひと言にぴったりです。",
+      "casual": 4
+    }
+  ],
+  "caption": "「休みはゆっくりできました？」英語で言えますか？\n\n休み明けの英語の会議で、最初のひと言に。本題の前にひと言雑談があるだけで、久しぶりの会議もぐっと話しやすくなりますよね。\n\n上司や取引先には How was your break?、同僚には Welcome back! がおすすめ！ 休み明けの会議の前に保存しておくと安心です。\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#仕事始め",
+    "#英語会議"
+  ],
+  "summary_chara": "happy",
+  "summary_says": "休み明けは\nHow was your break? から！"
+}

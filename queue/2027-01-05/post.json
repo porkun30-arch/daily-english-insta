@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-05",
+  "phrase": "カード使えますか？",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「カード\n使えますか？」",
+    "sub": "旅行に行く友達に\n送ってあげて！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「カード\n使えますか？」",
+    "body": "海外のお店やタクシーで\n現金が足りなさそうな時。\n\n「カード使えますか？」って\n意外とパッと出てこないですよね。",
+    "chara": "trouble",
+    "chara_says": "Can I use card…？\nこれで合ってる？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "Do you take cards?",
+      "note": "「カード使えますか？」の定番。\ntake は「受け付ける」という意味です。",
+      "example": {
+        "en": "Do you take cards, or is it cash only?",
+        "ja": "カード使えます？それとも現金だけ？"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "丁寧に聞くなら！",
+      "en": "Can I pay by card?",
+      "note": "「カードで払えますか？」。\nCan I use a card? でも通じます。",
+      "casual": 2
+    },
+    {
+      "en": "Can I pay with my phone?",
+      "note": "「スマホで払えますか？」。\nスマホのタッチ決済を使いたい時に。",
+      "casual": 3
+    },
+    {
+      "lead": "少しだけ買う時は！",
+      "en": "Is there a card minimum?",
+      "note": "「カードは最低いくらからですか？」。\n少額だとカード不可のお店もあります。",
+      "casual": 3
+    }
+  ],
+  "caption": "「カード使えますか？」英語で言えますか？\n\n海外旅行のお店やタクシーで、支払いの前にひと言聞いておくと安心です。Can I use a card? でも通じますが、お店では take を使った聞き方が定番です。\n\nまずは Do you take cards?、スマホで払いたいなら Can I pay with my phone? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#海外旅行準備"
+  ],
+  "reel": {
+    "hook": "海外のタクシー、カードで払えるか聞くには？",
+    "phrase_indexes": [
+      0,
+      1,
+      3
+    ]
+  },
+  "reel_caption": "「カード使えますか？」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "smug",
+  "summary_says": "支払いの前に\nDo you take cards?"
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-06",
+  "phrase": "確認しました（メールの返信）",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「確認\nしました」",
+    "sub": "メールで使える！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「確認しました」",
+    "body": "休み明けにたまった英語メール。\n「確認しました」と返したくて\nI confirmed. と書いていませんか？\n\nconfirm は「確定する」の意味。\n「見ました」とは少しズレるんです。",
+    "chara": "trouble",
+    "chara_says": "確認しました…\nI confirmed. でいい？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "lead": "社内ならこれ！",
+      "en": "Got it, thanks!",
+      "note": "「了解です、ありがとう！」。\n社内メールやチャットの返信に。",
+      "casual": 4
+    },
+    {
+      "en": "Noted, thanks.",
+      "note": "「承知しました」。短くて便利ですが、\nNoted. だけだと冷たく見えることも。",
+      "casual": 3
+    },
+    {
+      "lead": "取引先にも丁寧に！",
+      "en": "Thanks for the update.",
+      "note": "「ご連絡ありがとうございます」。\n報告や変更のお知らせへの返信に。",
+      "casual": 2
+    },
+    {
+      "en": "Thanks, I've received it.",
+      "note": "「受け取りました、ありがとうございます」。\n資料やファイルが届いた時の返信に。",
+      "casual": 2
+    }
+  ],
+  "caption": "「確認しました」英語で言えますか？\n\n英語のメールの返信で、I confirmed. と書いていませんか？ confirm は「（予定などを）確定する・正しいと確かめる」という意味なので、「メール見ました」とは少しズレてしまうんです。\n\n社内なら Got it, thanks!、取引先には Thanks for the update. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語メール"
+  ],
+  "summary_chara": "idea",
+  "summary_says": "返信の定番は\nThanks for the update."
+}

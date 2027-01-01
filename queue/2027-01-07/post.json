@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-07",
+  "phrase": "寒すぎません？",
+  "genre": "日常",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「寒すぎ\nません？」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「寒すぎません？」",
+    "body": "朝のエレベーターや会議の前、\n同僚とちょっと気まずい沈黙…\n\nそんな時は天気の話が\nいちばん無難で便利ですよね。",
+    "chara": "trouble",
+    "chara_says": "寒い…って\nVery cold だけ…？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "It's freezing today!",
+      "note": "「今日めちゃめちゃ寒いね！」。\nfreezing は「凍えるほど寒い」です。",
+      "tip": {
+        "en": "Stay warm!",
+        "ja": "別れ際に「あったかくしてね」と添えると◎"
+      },
+      "casual": 4
+    },
+    {
+      "en": "It's so cold, isn't it?",
+      "note": "「寒すぎません？」にいちばん近い形。\nisn't it? で同意を求める言い方に。",
+      "casual": 3
+    },
+    {
+      "lead": "会議室が寒い時は！",
+      "en": "Is it cold in here?",
+      "note": "「ここ、寒くないですか？」。\n会議室やオフィスが寒い時に。",
+      "example": {
+        "en": "Is it just me, or is it really cold in here?",
+        "ja": "私だけ？ここ、すごく寒くない？"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "仲のいい同僚に！",
+      "en": "I can't feel my fingers.",
+      "note": "「指の感覚がない…」。大げさに\n寒さを言うくだけた言い方です。",
+      "casual": 5
+    }
+  ],
+  "caption": "「寒すぎません？」英語で言えますか？\n\n職場の雑談・会議の前のひと言に。天気の話はいちばん無難な雑談ネタなので、ひとつ覚えておくと話しかけやすくなります。\n\nまずは It's freezing today!、会議室なら Is it cold in here? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#日常英会話",
+    "#職場英語",
+    "#スモールトーク"
+  ],
+  "reel": {
+    "hook": "寒い朝、同僚にひと言。英語でなんて言う？",
+    "phrase_indexes": [
+      0,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「寒すぎません？」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "happy",
+  "summary_says": "寒い朝は\nIt's freezing! で話しかける！"
+}

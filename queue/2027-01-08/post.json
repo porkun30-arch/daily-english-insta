@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-08",
+  "phrase": "いいと思います（賛成です）",
+  "genre": "会議",
+  "level": "ふつう",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「いいと\n思います」",
+    "sub": "英語で言えますか？",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「いいと思います」",
+    "body": "英語の会議で意見を聞かれて、\n賛成なのにパッと言葉が\n出てこないこと、ありますよね。\n\n賛成の言い方は、場面で\n使い分けるとぐっと自然です。",
+    "chara": "trouble",
+    "chara_says": "いいと思います…\nI think good？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "I agree.",
+      "note": "「賛成です」。はっきり同意を示す\n丁寧な言い方。上司や取引先にも◎。",
+      "tip": {
+        "en": "I agree with Ken.",
+        "ja": "with＋名前で「〜さんに賛成です」と言えます"
+      },
+      "casual": 2
+    },
+    {
+      "lead": "いちばん万能！",
+      "en": "Sounds good to me.",
+      "note": "「いいと思います」。案にも予定にも\n使える、いちばん便利なひと言です。",
+      "casual": 3
+    },
+    {
+      "lead": "日程や条件なら！",
+      "en": "That works for me.",
+      "note": "「それで大丈夫です」。日程や案が\n自分の都合に合う時にぴったり。",
+      "example": {
+        "en": "Friday at 3? That works for me.",
+        "ja": "金曜の3時？大丈夫です。"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "計画に乗るなら！",
+      "en": "I'm on board.",
+      "note": "「その計画、乗ります」。\nプロジェクトに賛成して加わる時に。",
+      "casual": 3
+    }
+  ],
+  "caption": "「いいと思います」英語で言えますか？\n\n英語の会議で意見を聞かれたら、I think 〜 のほかにも、賛成を伝える言い方がいろいろあります。案・日程・計画など、場面で使い分けるのがコツです。\n\nいちばん万能なのは Sounds good to me.、日程の相談なら That works for me. がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#ビジネス英語",
+    "#英語会議"
+  ],
+  "summary_chara": "smug",
+  "summary_says": "次の会議は\nSounds good to me!"
+}
