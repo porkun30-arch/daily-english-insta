@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-09",
+  "phrase": "早めにチェックインできますか？",
+  "genre": "旅行",
+  "level": "やさしい",
+  "background": "",
+  "cover": {
+    "tape": "今日から使える!",
+    "title": "「チェックイン\n早められますか？」",
+    "sub": "旅行前に見返せるように\n保存して！",
+    "chara": "normal"
+  },
+  "intro": {
+    "lead": "「チェックイン\n早められますか？」",
+    "body": "朝の便で到着して、ホテルに\n着いたのはまだお昼前。\n\nチェックインの時間まで長い…\nでも早く部屋で休みたいですよね。",
+    "chara": "trouble",
+    "chara_says": "Early check…？\nなんて言えばいい？"
+  },
+  "experience": {
+    "issue": null,
+    "comment_id": null,
+    "source": "",
+    "text": ""
+  },
+  "phrases": [
+    {
+      "en": "What time is check-in?",
+      "note": "「チェックインは何時からですか？」。\nまずは時間を確かめたい時に。",
+      "casual": 3
+    },
+    {
+      "lead": "フロントで聞くなら！",
+      "en": [
+        "Can I check in early?",
+        "Could I check in early?"
+      ],
+      "note": "「早めにチェックインできますか？」。\nCould にすると、より丁寧になります。",
+      "casual": 2
+    },
+    {
+      "en": "Is my room ready?",
+      "note": "「部屋はもう入れますか？」。\nyet を付けると急かす感じになることも。",
+      "tip": {
+        "en": "I'll wait in the lobby.",
+        "ja": "「ロビーで待っています」と添えるとスムーズ"
+      },
+      "casual": 3
+    },
+    {
+      "lead": "料金も確認！",
+      "en": "Is there an extra charge?",
+      "note": "「追加料金はかかりますか？」。\n早めのチェックインは有料のことも。",
+      "casual": 2
+    }
+  ],
+  "caption": "「早めにチェックインできますか？」英語で言えますか？\n\n海外のホテルに早く着いてしまった時に。朝の便で着くと、チェックインの時間までけっこう待つことがありますよね。\n\nフロントでは Could I check in early?、部屋の準備を聞くなら Is my room ready? がおすすめ！\n\nいちばん使ってみたいのは 1〜4 のどれ？番号でコメントしてください💬\n旅行に行く友達にも送ってあげてね✈️",
+  "hashtags": [
+    "#英語学習",
+    "#英会話",
+    "#旅行英会話",
+    "#海外旅行",
+    "#ホテル英語"
+  ],
+  "reel": {
+    "hook": "ホテルに早く着いちゃった！フロントでなんて言う？",
+    "phrase_indexes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "reel_caption": "「早めにチェックインできますか？」の英語、音声で発音チェック🎧 詳しくは今朝の投稿で👆",
+  "summary_chara": "idea",
+  "summary_says": "早く着いたら\nIs my room ready? と聞く！"
+}
